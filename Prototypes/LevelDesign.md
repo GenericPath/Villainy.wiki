@@ -15,6 +15,7 @@ Found the ice mage tower, which was planned to slow units, to not allow any diff
 
 New question: how much info is too much info in a tutorial level? Tutorial levels are specifically quick and easy to progress but will four separate tutorial levels with 5 units and 6 towers + the control and gameplay loop being taught be too quick? We will have to get feedback and possibly make more tutorial levels. We don’t want half the game to be very basic tutorial gameplay so we will have to get feedback from new players on how enjoyable it is.
 
-
-![](../uploads/LevelDesign1.jpg)
-![](../uploads/LevelDesign2.jpg)
+<p>
+<img src="https://raw.githubusercontent.com/wiki/GenericPath/Villainy/uploads/LevelDesign1.jpg" width="49%">
+<img src="https://raw.githubusercontent.com/wiki/GenericPath/Villainy/uploads/LevelDesign2.jpg" width="49%">
+</p>
