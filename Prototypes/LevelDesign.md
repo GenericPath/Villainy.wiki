@@ -16,5 +16,5 @@ Found the ice mage tower, which was planned to slow units, to not allow any diff
 New question: how much info is too much info in a tutorial level? Tutorial levels are specifically quick and easy to progress but will four separate tutorial levels with 5 units and 6 towers + the control and gameplay loop being taught be too quick? We will have to get feedback and possibly make more tutorial levels. We don’t want half the game to be very basic tutorial gameplay so we will have to get feedback from new players on how enjoyable it is.
 
 
-![Scan_3417_001_24-01-2020-page-001](../uploads/241990bc052bd7392746746e304c05df/Scan_3417_001_24-01-2020-page-001.jpg)
-![Scan_3415_001_24-01-2020-page-001](../uploads/4a195bad5758d1297caaee3f47160d8b/Scan_3415_001_24-01-2020-page-001.jpg)
+![](../uploads/LevelDesign1.jpg)
+![](../uploads/LevelDesign2.jpg)
